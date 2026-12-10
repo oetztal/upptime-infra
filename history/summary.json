@@ -286,11 +286,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/pad.$internal_domain.ico",
     "slug": "pad",
     "status": "down",
-    "uptime": "97.87%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "63.60%",
-    "uptimeYear": "96.76%",
+    "uptime": "97.86%",
+    "uptimeDay": "90.23%",
+    "uptimeWeek": "98.60%",
+    "uptimeMonth": "63.28%",
+    "uptimeYear": "96.73%",
     "time": 692,
     "timeDay": 384,
     "timeWeek": 541,
@@ -314,7 +314,7 @@
       "2026-11-22": 1440,
       "2026-11-21": 1440,
       "2026-11-20": 843,
-      "2026-12-10": 1
+      "2026-12-10": 141
     }
   },
   {
@@ -326,7 +326,7 @@
     "uptime": "89.96%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "79.41%",
+    "uptimeMonth": "79.73%",
     "uptimeYear": "95.47%",
     "time": 715,
     "timeDay": 544,
