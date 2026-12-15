@@ -1,7 +1,7 @@
 url: https://sso.$INTERNAL_DOMAIN/realms/$INTERNAL_REALM/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 569
-lastUpdated: 2026-12-14T10:36:32.539Z
+responseTime: 703
+lastUpdated: 2026-12-15T16:36:26.225Z
 startTime: 2025-03-20T15:05:22.303Z
 generator: Upptime <https://github.com/upptime/upptime>
