@@ -1,7 +1,7 @@
 url: mail.$INTERNAL_DOMAIN
 status: up
 code: 200
-responseTime: 116
-lastUpdated: 2027-01-01T03:40:50.330Z
+responseTime: 105
+lastUpdated: 2027-01-02T03:15:36.179Z
 startTime: 2025-03-20T22:23:40.921Z
 generator: Upptime <https://github.com/upptime/upptime>
